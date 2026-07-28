@@ -1,5 +1,6 @@
 # Build artifacts
 bin/
+obj/
 *.o
 *.a
 *.so
@@ -25,3 +26,4 @@ __pycache__/
 .venv/
 venv/
 env/
+obj/
