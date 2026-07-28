@@ -1,9 +1,9 @@
 # Build artifacts
 bin/
-/generate_qr_code
 *.o
-*.out
-*.bin
+*.a
+*.so
+*.dylib
 
 # IDE
 .vscode/
